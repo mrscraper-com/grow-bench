@@ -1,0 +1,98 @@
+{
+  "id": "20261210-034457-apify",
+  "provider": "apify",
+  "provider_name": "Apify",
+  "provider_doc": "Apify via run-sync of the Apify-maintained JSDOM Scraper actor, POST https://api.apify.com/v2/acts/apify~jsdom-scraper/run-sync-get-dataset-items. Country: proxyConfiguration.apifyProxyCountry (ISO 3166-1 alpha-2, upper case; non-US needs apifyProxyGroups [\"RESIDENTIAL\"], which fetch() adds); omitted = Apify Proxy auto mode, the account's shared datacenter IPs (US).",
+  "command": "python3 scrape_html.py ota-ecommerce-benchmark.csv --retries 3 --countries countries.csv --provider apify -c 4 --stop-on 'monthly usage' --runs-dir runs/default",
+  "input": "ota-ecommerce-benchmark.csv",
+  "urls": 5000,
+  "limit": null,
+  "concurrency": 4,
+  "retries": 3,
+  "country": null,
+  "country_map": {
+    "gaincity.com": "sg",
+    "bukalapak.com": "id",
+    "showpo.com": "au"
+  },
+  "countries": {
+    "sg": 17,
+    "au": 15,
+    "id": 5
+  },
+  "params": {},
+  "timeout": 360,
+  "host": "mac-m6-rnd-2",
+  "started_at": "2026-12-10T03:44:57Z",
+  "finished_at": "2026-12-10T08:25:22Z",
+  "status": "finished",
+  "provider_settings": {},
+  "summary": {
+    "done": 5000,
+    "ok": 4561,
+    "failed": 439,
+    "latency": {
+      "avg": 11.158,
+      "p50": 8.229,
+      "p95": 26.302,
+      "max": 188.924
+    },
+    "html_bytes": 2879267215,
+    "wall_secs": 16825.1,
+    "errors": [
+      {
+        "status": 403,
+        "reason": "Forbidden",
+        "count": 287
+      },
+      {
+        "status": 404,
+        "reason": "Not Found",
+        "count": 45
+      },
+      {
+        "status": 429,
+        "reason": "Too Many Requests",
+        "count": 31
+      },
+      {
+        "status": 471,
+        "reason": "Error",
+        "count": 30
+      },
+      {
+        "status": 405,
+        "reason": "Method Not Allowed",
+        "count": 18
+      },
+      {
+        "status": 503,
+        "reason": "Service Unavailable",
+        "count": 16
+      },
+      {
+        "status": 406,
+        "reason": "Not Acceptable",
+        "count": 6
+      },
+      {
+        "status": 410,
+        "reason": "Gone",
+        "count": 4
+      },
+      {
+        "status": 599,
+        "reason": "Error: Data item at index 0 is too large (size: 11221927 bytes, limit: 9436240 bytes)",
+        "count": 1
+      },
+      {
+        "status": 400,
+        "reason": "Bad Request",
+        "count": 1
+      }
+    ],
+    "attempts": 6302,
+    "retried": 504,
+    "recovered": 169
+  }
+}

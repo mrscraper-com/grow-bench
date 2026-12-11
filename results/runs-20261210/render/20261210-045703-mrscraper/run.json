@@ -1,0 +1,75 @@
+{
+  "id": "20261210-045703-mrscraper",
+  "provider": "mrscraper",
+  "provider_name": "MrScraper",
+  "provider_doc": "MrScraper via Scrape HTML (GET https://api.mrscraper.com/?url=…&html=true). Country: geoCode (alpha-2); omitted = us.",
+  "command": "python3 scrape_html.py ota-ecommerce-benchmark.csv --retries 3 --countries countries.csv --provider mrscraper -c 10 -p browserRendering=true --runs-dir runs/render",
+  "input": "ota-ecommerce-benchmark.csv",
+  "urls": 5000,
+  "limit": null,
+  "concurrency": 10,
+  "retries": 3,
+  "country": null,
+  "country_map": {
+    "gaincity.com": "sg",
+    "bukalapak.com": "id",
+    "showpo.com": "au"
+  },
+  "countries": {
+    "sg": 17,
+    "au": 15,
+    "id": 5
+  },
+  "params": {
+    "browserRendering": "true"
+  },
+  "timeout": 360,
+  "host": "mac-m6-rnd-2",
+  "started_at": "2026-12-10T04:57:03Z",
+  "finished_at": "2026-12-10T07:50:45Z",
+  "status": "finished",
+  "provider_settings": {},
+  "summary": {
+    "done": 5000,
+    "ok": 4956,
+    "failed": 44,
+    "latency": {
+      "avg": 17.141,
+      "p50": 14.563,
+      "p95": 34.121,
+      "max": 235.789
+    },
+    "html_bytes": 3718326034,
+    "wall_secs": 10422.5,
+    "errors": [
+      {
+        "status": 404,
+        "reason": "Not Found",
+        "count": 28
+      },
+      {
+        "status": 502,
+        "reason": "We could not get this page after 6 attempts, each with a new session and IP. Please retry. If it keeps failing, contact support@mrscraper.com with request id <id>.",
+        "count": 8
+      },
+      {
+        "status": 410,
+        "reason": "Gone",
+        "count": 4
+      },
+      {
+        "status": 504,
+        "reason": "Scrape timed out: the scraper did not answer in time",
+        "count": 2
+      },
+      {
+        "status": 503,
+        "reason": "Service Unavailable",
+        "count": 2
+      }
+    ],
+    "attempts": 5121,
+    "retried": 86,
+    "recovered": 74
+  }
+}

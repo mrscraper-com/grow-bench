@@ -1,0 +1,153 @@
+provider,category,sub_category,urls,first_answer_ok,first_answer_rate,final_ok,final_rate,median_secs
+MrScraper,E-commerce,(all),2500,2489,99.56,2492,99.68,7.95
+MrScraper,OTA,(all),2500,2499,99.96,2499,99.96,6.47
+Firecrawl,E-commerce,(all),2500,2477,99.08,2486,99.44,8.09
+Firecrawl,OTA,(all),2500,2458,98.32,2462,98.48,6.37
+Zyte API,E-commerce,(all),2500,2438,97.52,2467,98.68,7.16
+Zyte API,OTA,(all),2500,2444,97.76,2450,98.0,5.72
+Bright Data,E-commerce,(all),2500,2341,93.64,2386,95.44,8.8
+Bright Data,OTA,(all),2500,2438,97.52,2458,98.32,7.71
+Decodo,E-commerce,(all),2500,2366,94.64,2382,95.28,8.33
+Decodo,OTA,(all),2500,2356,94.24,2369,94.76,6.95
+Browserbase,E-commerce,(all),2500,2308,92.32,2332,93.28,5.67
+Browserbase,OTA,(all),2500,2380,95.2,2387,95.48,4.54
+Oxylabs,E-commerce,(all),2500,2305,92.2,2325,93.0,7.02
+Oxylabs,OTA,(all),2500,2382,95.28,2386,95.44,5.94
+Apify,E-commerce,(all),2500,2005,80.2,2206,88.24,9.42
+Apify,OTA,(all),2500,2285,91.4,2383,95.32,8.07
+MrScraper,E-commerce,automotive,2,2,100.0,2,100.0,8.72
+MrScraper,E-commerce,beauty & personal care,387,385,99.48,385,99.48,10.52
+MrScraper,E-commerce,books & media,21,21,100.0,21,100.0,4.86
+MrScraper,E-commerce,clothing,582,581,99.83,581,99.83,7.92
+MrScraper,E-commerce,electronics,468,467,99.79,468,100.0,7.16
+MrScraper,E-commerce,foods,364,360,98.9,362,99.45,7.96
+MrScraper,E-commerce,home & living,286,286,100.0,286,100.0,7.98
+MrScraper,E-commerce,marketplace,175,172,98.29,172,98.29,7.33
+MrScraper,E-commerce,sports & outdoors,215,215,100.0,215,100.0,8.55
+MrScraper,OTA,car rental,307,307,100.0,307,100.0,6.64
+MrScraper,OTA,cruises,318,317,99.69,317,99.69,6.6
+MrScraper,OTA,experience,341,341,100.0,341,100.0,6.38
+MrScraper,OTA,flight,357,357,100.0,357,100.0,6.71
+MrScraper,OTA,ground transport,165,165,100.0,165,100.0,6.76
+MrScraper,OTA,hotel,339,339,100.0,339,100.0,6.51
+MrScraper,OTA,multi-service,17,17,100.0,17,100.0,12.31
+MrScraper,OTA,tour package,656,656,100.0,656,100.0,5.93
+Firecrawl,E-commerce,automotive,2,2,100.0,2,100.0,5.5
+Firecrawl,E-commerce,beauty & personal care,387,380,98.19,385,99.48,8.55
+Firecrawl,E-commerce,books & media,21,21,100.0,21,100.0,4.63
+Firecrawl,E-commerce,clothing,582,581,99.83,581,99.83,8.15
+Firecrawl,E-commerce,electronics,468,465,99.36,467,99.79,8.19
+Firecrawl,E-commerce,foods,364,361,99.18,362,99.45,6.58
+Firecrawl,E-commerce,home & living,286,286,100.0,286,100.0,9.42
+Firecrawl,E-commerce,marketplace,175,166,94.86,167,95.43,7.68
+Firecrawl,E-commerce,sports & outdoors,215,215,100.0,215,100.0,8.19
+Firecrawl,OTA,car rental,307,306,99.67,307,100.0,5.42
+Firecrawl,OTA,cruises,318,316,99.37,317,99.69,6.33
+Firecrawl,OTA,experience,341,341,100.0,341,100.0,6.01
+Firecrawl,OTA,flight,357,335,93.84,335,93.84,7.41
+Firecrawl,OTA,ground transport,165,165,100.0,165,100.0,5.65
+Firecrawl,OTA,hotel,339,324,95.58,325,95.87,6.47
+Firecrawl,OTA,multi-service,17,17,100.0,17,100.0,7.38
+Firecrawl,OTA,tour package,656,654,99.7,655,99.85,6.66
+Zyte API,E-commerce,automotive,2,2,100.0,2,100.0,5.76
+Zyte API,E-commerce,beauty & personal care,387,364,94.06,380,98.19,6.66
+Zyte API,E-commerce,books & media,21,21,100.0,21,100.0,12.95
+Zyte API,E-commerce,clothing,582,572,98.28,573,98.45,7.5
+Zyte API,E-commerce,electronics,468,459,98.08,466,99.57,7.34
+Zyte API,E-commerce,foods,364,359,98.63,362,99.45,5.82
+Zyte API,E-commerce,home & living,286,286,100.0,286,100.0,7.14
+Zyte API,E-commerce,marketplace,175,166,94.86,167,95.43,9.5
+Zyte API,E-commerce,sports & outdoors,215,209,97.21,210,97.67,7.41
+Zyte API,OTA,car rental,307,305,99.35,305,99.35,5.12
+Zyte API,OTA,cruises,318,316,99.37,317,99.69,6.0
+Zyte API,OTA,experience,341,340,99.71,341,100.0,5.39
+Zyte API,OTA,flight,357,342,95.8,342,95.8,6.32
+Zyte API,OTA,ground transport,165,165,100.0,165,100.0,5.96
+Zyte API,OTA,hotel,339,324,95.58,325,95.87,6.18
+Zyte API,OTA,multi-service,17,14,82.35,17,100.0,15.95
+Zyte API,OTA,tour package,656,638,97.26,638,97.26,5.48
+Bright Data,E-commerce,automotive,2,2,100.0,2,100.0,8.94
+Bright Data,E-commerce,beauty & personal care,387,359,92.76,368,95.09,9.48
+Bright Data,E-commerce,books & media,21,20,95.24,20,95.24,8.93
+Bright Data,E-commerce,clothing,582,538,92.44,548,94.16,8.38
+Bright Data,E-commerce,electronics,468,431,92.09,447,95.51,9.61
+Bright Data,E-commerce,foods,364,347,95.33,352,96.7,7.75
+Bright Data,E-commerce,home & living,286,283,98.95,284,99.3,9.1
+Bright Data,E-commerce,marketplace,175,150,85.71,154,88.0,10.21
+Bright Data,E-commerce,sports & outdoors,215,211,98.14,211,98.14,8.69
+Bright Data,OTA,car rental,307,279,90.88,286,93.16,7.03
+Bright Data,OTA,cruises,318,311,97.8,312,98.11,7.71
+Bright Data,OTA,experience,341,329,96.48,340,99.71,7.19
+Bright Data,OTA,flight,357,354,99.16,354,99.16,8.63
+Bright Data,OTA,ground transport,165,165,100.0,165,100.0,8.05
+Bright Data,OTA,hotel,339,329,97.05,330,97.35,7.91
+Bright Data,OTA,multi-service,17,15,88.24,15,88.24,14.7
+Bright Data,OTA,tour package,656,656,100.0,656,100.0,7.5
+Decodo,E-commerce,automotive,2,2,100.0,2,100.0,7.18
+Decodo,E-commerce,beauty & personal care,387,338,87.34,343,88.63,9.21
+Decodo,E-commerce,books & media,21,20,95.24,20,95.24,6.45
+Decodo,E-commerce,clothing,582,549,94.33,556,95.53,8.76
+Decodo,E-commerce,electronics,468,450,96.15,450,96.15,8.78
+Decodo,E-commerce,foods,364,356,97.8,359,98.63,6.66
+Decodo,E-commerce,home & living,286,281,98.25,282,98.6,8.07
+Decodo,E-commerce,marketplace,175,157,89.71,157,89.71,8.67
+Decodo,E-commerce,sports & outdoors,215,213,99.07,213,99.07,8.61
+Decodo,OTA,car rental,307,292,95.11,292,95.11,6.48
+Decodo,OTA,cruises,318,315,99.06,317,99.69,7.33
+Decodo,OTA,experience,341,326,95.6,329,96.48,6.53
+Decodo,OTA,flight,357,262,73.39,263,73.67,8.59
+Decodo,OTA,ground transport,165,165,100.0,165,100.0,6.98
+Decodo,OTA,hotel,339,328,96.76,333,98.23,6.8
+Decodo,OTA,multi-service,17,12,70.59,14,82.35,12.81
+Decodo,OTA,tour package,656,656,100.0,656,100.0,7.01
+Browserbase,E-commerce,automotive,2,2,100.0,2,100.0,5.49
+Browserbase,E-commerce,beauty & personal care,387,350,90.44,360,93.02,5.74
+Browserbase,E-commerce,books & media,21,21,100.0,21,100.0,3.42
+Browserbase,E-commerce,clothing,582,529,90.89,535,91.92,5.83
+Browserbase,E-commerce,electronics,468,418,89.32,419,89.53,6.13
+Browserbase,E-commerce,foods,364,359,98.63,361,99.18,4.61
+Browserbase,E-commerce,home & living,286,285,99.65,285,99.65,6.31
+Browserbase,E-commerce,marketplace,175,139,79.43,142,81.14,5.28
+Browserbase,E-commerce,sports & outdoors,215,205,95.35,207,96.28,5.23
+Browserbase,OTA,car rental,307,296,96.42,296,96.42,3.82
+Browserbase,OTA,cruises,318,316,99.37,316,99.37,4.86
+Browserbase,OTA,experience,341,288,84.46,288,84.46,4.42
+Browserbase,OTA,flight,357,349,97.76,349,97.76,5.42
+Browserbase,OTA,ground transport,165,146,88.48,146,88.48,4.1
+Browserbase,OTA,hotel,339,330,97.35,336,99.12,4.58
+Browserbase,OTA,multi-service,17,7,41.18,7,41.18,6.96
+Browserbase,OTA,tour package,656,648,98.78,649,98.93,4.32
+Oxylabs,E-commerce,automotive,2,2,100.0,2,100.0,6.98
+Oxylabs,E-commerce,beauty & personal care,387,339,87.6,345,89.15,7.67
+Oxylabs,E-commerce,books & media,21,18,85.71,18,85.71,5.73
+Oxylabs,E-commerce,clothing,582,543,93.3,547,93.99,7.31
+Oxylabs,E-commerce,electronics,468,438,93.59,441,94.23,7.51
+Oxylabs,E-commerce,foods,364,353,96.98,357,98.08,5.29
+Oxylabs,E-commerce,home & living,286,270,94.41,270,94.41,6.95
+Oxylabs,E-commerce,marketplace,175,130,74.29,131,74.86,6.99
+Oxylabs,E-commerce,sports & outdoors,215,212,98.6,214,99.53,7.3
+Oxylabs,OTA,car rental,307,294,95.77,294,95.77,5.54
+Oxylabs,OTA,cruises,318,317,99.69,317,99.69,6.14
+Oxylabs,OTA,experience,341,338,99.12,340,99.71,5.82
+Oxylabs,OTA,flight,357,266,74.51,266,74.51,6.61
+Oxylabs,OTA,ground transport,165,165,100.0,165,100.0,6.02
+Oxylabs,OTA,hotel,339,335,98.82,335,98.82,6.06
+Oxylabs,OTA,multi-service,17,14,82.35,16,94.12,12.6
+Oxylabs,OTA,tour package,656,653,99.54,653,99.54,5.66
+Apify,E-commerce,automotive,2,2,100.0,2,100.0,8.54
+Apify,E-commerce,beauty & personal care,387,286,73.9,322,83.2,9.71
+Apify,E-commerce,books & media,21,21,100.0,21,100.0,6.06
+Apify,E-commerce,clothing,582,460,79.04,523,89.86,9.97
+Apify,E-commerce,electronics,468,379,80.98,408,87.18,10.05
+Apify,E-commerce,foods,364,341,93.68,347,95.33,8.19
+Apify,E-commerce,home & living,286,250,87.41,283,98.95,9.99
+Apify,E-commerce,marketplace,175,148,84.57,149,85.14,7.62
+Apify,E-commerce,sports & outdoors,215,118,54.88,151,70.23,8.72
+Apify,OTA,car rental,307,283,92.18,287,93.49,7.35
+Apify,OTA,cruises,318,316,99.37,317,99.69,8.2
+Apify,OTA,experience,341,311,91.2,322,94.43,7.71
+Apify,OTA,flight,357,302,84.59,325,91.04,9.3
+Apify,OTA,ground transport,165,138,83.64,161,97.58,8.48
+Apify,OTA,hotel,339,309,91.15,317,93.51,8.11
+Apify,OTA,multi-service,17,5,29.41,8,47.06,11.12
+Apify,OTA,tour package,656,621,94.66,646,98.48,7.91

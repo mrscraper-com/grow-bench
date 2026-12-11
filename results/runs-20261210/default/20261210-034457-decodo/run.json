@@ -1,0 +1,98 @@
+{
+  "id": "20261210-034457-decodo",
+  "provider": "decodo",
+  "provider_name": "Decodo",
+  "provider_doc": "Decodo via Site Unblocker (HTTPS proxy unblock.decodo.com:60000; DECODO_API_KEY is its base64 user:password), fetched with curl. Country: X-SU-Geo header (full country name, e.g. \"Singapore\"); omitted = a location Decodo picks.",
+  "command": "python3 scrape_html.py ota-ecommerce-benchmark.csv --retries 3 --countries countries.csv --provider decodo -c 10 --runs-dir runs/default",
+  "input": "ota-ecommerce-benchmark.csv",
+  "urls": 5000,
+  "limit": null,
+  "concurrency": 10,
+  "retries": 3,
+  "country": null,
+  "country_map": {
+    "gaincity.com": "sg",
+    "bukalapak.com": "id",
+    "showpo.com": "au"
+  },
+  "countries": {
+    "sg": 17,
+    "au": 15,
+    "id": 5
+  },
+  "params": {},
+  "timeout": 360,
+  "host": "mac-m6-rnd-2",
+  "started_at": "2026-12-10T03:44:57Z",
+  "finished_at": "2026-12-10T05:18:13Z",
+  "status": "finished",
+  "provider_settings": {},
+  "summary": {
+    "done": 5000,
+    "ok": 4744,
+    "failed": 256,
+    "latency": {
+      "avg": 5.654,
+      "p50": 4.639,
+      "p95": 11.584,
+      "max": 72.213
+    },
+    "html_bytes": 3102994724,
+    "wall_secs": 5596.3,
+    "errors": [
+      {
+        "status": 599,
+        "reason": "We were not able to scrape the target. You can try the following: 1) Switch between JS and non-JS rendering, 2) Retry the request, 3) Switch to a different geo-location.",
+        "count": 96
+      },
+      {
+        "status": 599,
+        "reason": "Url is not supported.",
+        "count": 64
+      },
+      {
+        "status": 404,
+        "reason": "Not Found",
+        "count": 30
+      },
+      {
+        "status": 550,
+        "reason": "Error",
+        "count": 23
+      },
+      {
+        "status": 406,
+        "reason": "Not Acceptable",
+        "count": 20
+      },
+      {
+        "status": 471,
+        "reason": "Error",
+        "count": 9
+      },
+      {
+        "status": 405,
+        "reason": "Method Not Allowed",
+        "count": 6
+      },
+      {
+        "status": 410,
+        "reason": "Gone",
+        "count": 4
+      },
+      {
+        "status": 599,
+        "reason": "Something went wrong. Please try again later",
+        "count": 3
+      },
+      {
+        "status": 401,
+        "reason": "Unauthorized",
+        "count": 1
+      }
+    ],
+    "attempts": 5600,
+    "retried": 216,
+    "recovered": 30
+  }
+}

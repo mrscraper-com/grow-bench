@@ -1,0 +1,102 @@
+{
+  "id": "20261201-031829-browserbase",
+  "provider": "browserbase",
+  "provider_name": "Browserbase",
+  "provider_doc": "Browserbase via the Fetch API (POST https://api.browserbase.com/v1/fetch). Country: proxies.geolocation.country (ISO 3166-1 alpha-2, upper case; routes through Browserbase's residential proxies); omitted = no proxy, a direct request from Browserbase's own servers.",
+  "command": "python3 scrape_html.py ota-ecommerce-benchmark.csv --provider browserbase -c 5 --retries 3 --countries countries.csv",
+  "input": "ota-ecommerce-benchmark.csv",
+  "urls": 5000,
+  "limit": null,
+  "concurrency": 5,
+  "retries": 3,
+  "country": null,
+  "country_map": {
+    "gaincity.com": "sg",
+    "bukalapak.com": "id",
+    "showpo.com": "au"
+  },
+  "countries": {
+    "sg": 17,
+    "au": 15,
+    "id": 5
+  },
+  "params": {},
+  "timeout": 360,
+  "host": "mac-m6-rnd-2",
+  "started_at": "2026-12-01T03:18:29Z",
+  "finished_at": "2026-12-01T05:36:49Z",
+  "status": "finished",
+  "summary": {
+    "done": 5000,
+    "ok": 4719,
+    "failed": 281,
+    "latency": {
+      "avg": 7.938,
+      "p50": 5.099,
+      "p95": 21.888,
+      "max": 225.082
+    },
+    "html_bytes": 2930827136,
+    "wall_secs": 8299.4,
+    "errors": [
+      {
+        "status": 403,
+        "reason": "Forbidden",
+        "count": 177
+      },
+      {
+        "status": 406,
+        "reason": "Not Acceptable",
+        "count": 51
+      },
+      {
+        "status": 502,
+        "reason": "The response body exceeded the maximum allowed size of 5MB. Use a browser session to handle large responses.",
+        "count": 20
+      },
+      {
+        "status": 504,
+        "reason": "fetch timed out",
+        "count": 10
+      },
+      {
+        "status": 404,
+        "reason": "Not Found",
+        "count": 7
+      },
+      {
+        "status": 503,
+        "reason": "Service Unavailable",
+        "count": 6
+      },
+      {
+        "status": 432,
+        "reason": "Error",
+        "count": 4
+      },
+      {
+        "status": 429,
+        "reason": "Too Many Requests",
+        "count": 3
+      },
+      {
+        "status": 500,
+        "reason": "Internal Server Error",
+        "count": 1
+      },
+      {
+        "status": 410,
+        "reason": "Gone",
+        "count": 1
+      },
+      {
+        "status": 502,
+        "reason": "The fetched response body was truncated or could not be decoded with its Content-Encoding.",
+        "count": 1
+      }
+    ],
+    "attempts": 5711,
+    "retried": 261,
+    "recovered": 43
+  }
+}

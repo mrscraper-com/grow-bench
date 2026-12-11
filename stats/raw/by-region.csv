@@ -1,0 +1,57 @@
+provider,region,urls,first_answer_ok,first_answer_rate,final_ok,final_rate,median_secs
+MrScraper,East Asia,714,713,99.86,713,99.86,8.21
+MrScraper,Europe,714,708,99.16,709,99.3,7.79
+MrScraper,MENA,714,712,99.72,714,100.0,6.55
+MrScraper,North America,715,713,99.72,713,99.72,6.63
+MrScraper,Oceania,714,713,99.86,713,99.86,7.63
+MrScraper,South America,714,714,100.0,714,100.0,6.37
+MrScraper,South East Asia,715,715,100.0,715,100.0,6.82
+Firecrawl,East Asia,714,710,99.44,711,99.58,7.95
+Firecrawl,Europe,714,706,98.88,709,99.3,7.37
+Firecrawl,MENA,714,673,94.26,678,94.96,6.43
+Firecrawl,North America,715,712,99.58,713,99.72,7.23
+Firecrawl,Oceania,714,712,99.72,713,99.86,7.88
+Firecrawl,South America,714,714,100.0,714,100.0,6.35
+Firecrawl,South East Asia,715,708,99.02,710,99.3,7.46
+Zyte API,East Asia,714,706,98.88,709,99.3,5.87
+Zyte API,Europe,714,704,98.6,705,98.74,6.6
+Zyte API,MENA,714,683,95.66,687,96.22,6.76
+Zyte API,North America,715,691,96.64,695,97.2,6.44
+Zyte API,Oceania,714,695,97.34,709,99.3,6.49
+Zyte API,South America,714,699,97.9,700,98.04,6.13
+Zyte API,South East Asia,715,704,98.46,712,99.58,6.67
+Bright Data,East Asia,714,707,99.02,711,99.58,7.64
+Bright Data,Europe,714,664,93.0,675,94.54,8.2
+Bright Data,MENA,714,700,98.04,704,98.6,8.29
+Bright Data,North America,715,655,91.61,668,93.43,7.55
+Bright Data,Oceania,714,703,98.46,708,99.16,8.59
+Bright Data,South America,714,687,96.22,706,98.88,8.63
+Bright Data,South East Asia,715,663,92.73,672,93.99,8.31
+Decodo,East Asia,714,678,94.96,678,94.96,6.95
+Decodo,Europe,714,676,94.68,677,94.82,7.65
+Decodo,MENA,714,689,96.5,693,97.06,8.27
+Decodo,North America,715,688,96.22,693,96.92,7.78
+Decodo,Oceania,714,661,92.58,664,93.0,8.28
+Decodo,South America,714,641,89.78,650,91.04,7.45
+Decodo,South East Asia,715,689,96.36,696,97.34,7.35
+Browserbase,East Asia,714,690,96.64,697,97.62,4.17
+Browserbase,Europe,714,665,93.14,666,93.28,5.55
+Browserbase,MENA,714,689,96.5,692,96.92,5.43
+Browserbase,North America,715,704,98.46,705,98.6,5.28
+Browserbase,Oceania,714,624,87.39,626,87.68,5.58
+Browserbase,South America,714,654,91.6,659,92.3,4.68
+Browserbase,South East Asia,715,662,92.59,674,94.27,4.84
+Oxylabs,East Asia,714,682,95.52,684,95.8,5.6
+Oxylabs,Europe,714,653,91.46,653,91.46,6.29
+Oxylabs,MENA,714,672,94.12,678,94.96,6.47
+Oxylabs,North America,715,685,95.8,688,96.22,6.53
+Oxylabs,Oceania,714,659,92.3,661,92.58,7.1
+Oxylabs,South America,714,632,88.52,636,89.08,6.3
+Oxylabs,South East Asia,715,704,98.46,711,99.44,6.63
+Apify,East Asia,714,632,88.52,671,93.98,7.78
+Apify,Europe,714,630,88.24,671,93.98,9.34
+Apify,MENA,714,635,88.94,658,92.16,8.51
+Apify,North America,715,577,80.7,637,89.09,8.67
+Apify,Oceania,714,577,80.81,641,89.78,9.08
+Apify,South America,714,637,89.22,672,94.12,8.49
+Apify,South East Asia,715,602,84.2,639,89.37,8.48

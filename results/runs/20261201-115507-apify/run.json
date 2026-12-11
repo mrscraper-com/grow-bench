@@ -1,0 +1,134 @@
+{
+  "id": "20261201-115507-apify",
+  "provider": "apify",
+  "provider_name": "Apify",
+  "provider_doc": "Apify via run-sync of the Apify-maintained JSDOM Scraper actor, POST https://api.apify.com/v2/acts/apify~jsdom-scraper/run-sync-get-dataset-items. Country: proxyConfiguration.apifyProxyCountry (ISO 3166-1 alpha-2, upper case; non-US needs apifyProxyGroups [\"RESIDENTIAL\"], which fetch() adds); omitted = Apify Proxy auto mode, the account's shared datacenter IPs (US).",
+  "command": "python3 scrape_html.py ota-ecommerce-benchmark.csv --provider apify -c 4 --retries 3 --countries countries.csv --stop-on 'usage hard limit'",
+  "input": "ota-ecommerce-benchmark.csv",
+  "urls": 5000,
+  "limit": null,
+  "concurrency": 4,
+  "retries": 3,
+  "country": null,
+  "country_map": {
+    "gaincity.com": "sg",
+    "bukalapak.com": "id",
+    "showpo.com": "au"
+  },
+  "countries": {
+    "sg": 17,
+    "au": 15,
+    "id": 5
+  },
+  "params": {},
+  "timeout": 360,
+  "host": "mac-m6-rnd-2",
+  "started_at": "2026-12-01T11:55:07Z",
+  "finished_at": "2026-12-02T07:36:38Z",
+  "status": "finished",
+  "provider_settings": {},
+  "summary": {
+    "done": 5000,
+    "ok": 4589,
+    "failed": 411,
+    "latency": {
+      "avg": 13.145,
+      "p50": 8.801,
+      "p95": 40.447,
+      "max": 258.957
+    },
+    "html_bytes": 2853171907,
+    "wall_secs": 23690.4,
+    "errors": [
+      {
+        "status": 403,
+        "reason": "Forbidden",
+        "count": 277
+      },
+      {
+        "status": 404,
+        "reason": "Not Found",
+        "count": 40
+      },
+      {
+        "status": 429,
+        "reason": "Too Many Requests",
+        "count": 27
+      },
+      {
+        "status": 471,
+        "reason": "Error",
+        "count": 26
+      },
+      {
+        "status": 405,
+        "reason": "Method Not Allowed",
+        "count": 22
+      },
+      {
+        "status": 406,
+        "reason": "Not Acceptable",
+        "count": 10
+      },
+      {
+        "status": 400,
+        "reason": "Bad Request",
+        "count": 3
+      },
+      {
+        "status": 401,
+        "reason": "Unauthorized",
+        "count": 3
+      },
+      {
+        "status": 599,
+        "reason": "Error: Data item at index 0 is too large (size: 10555739 bytes, limit: 9436240 bytes)",
+        "count": 1
+      },
+      {
+        "status": 410,
+        "reason": "Gone",
+        "count": 1
+      },
+      {
+        "status": 599,
+        "reason": "RequestError: The HTTP/2 stream has been early terminated",
+        "count": 1
+      }
+    ],
+    "attempts": 6624,
+    "retried": 607,
+    "recovered": 300
+  },
+  "note": "The first Apify account's $5 of free monthly usage ran out at 13:42:14 UTC on 2026-12-01, after 1,135 URLs; its 15,763 refused requests after that are in results.uncut.jsonl, not in the run. On 2026-12-02 the run went on from there with four more free accounts ($5 each), moving to the next one whenever one ran out.",
+  "reruns": [
+    {
+      "command": "python3 scrape_html.py runs/20261201-115507-apify/not-reached.csv --provider apify -c 4 --countries countries.csv --into runs/20261201-115507-apify --stop-on 'monthly usage'",
+      "input": "runs/20261201-115507-apify/not-reached.csv",
+      "urls": 3865,
+      "concurrency": 4,
+      "retries": 0,
+      "params": {},
+      "provider_settings": {},
+      "host": "mac-m6-rnd-2",
+      "started_at": "2026-12-02T02:48:54Z",
+      "finished_at": "2026-12-02T05:47:55Z",
+      "wall_secs": 10740.1,
+      "recovered": 3286
+    },
+    {
+      "command": "python3 scrape_html.py runs/20261201-115507-apify/retry.csv --provider apify -c 4 --retries 2 --countries countries.csv --into runs/20261201-115507-apify --stop-on 'monthly usage'",
+      "input": "runs/20261201-115507-apify/retry.csv",
+      "urls": 607,
+      "concurrency": 4,
+      "retries": 2,
+      "params": {},
+      "provider_settings": {},
+      "host": "mac-m6-rnd-2",
+      "started_at": "2026-12-02T05:47:55Z",
+      "finished_at": "2026-12-02T07:36:38Z",
+      "wall_secs": 6523.3,
+      "recovered": 300
+    }
+  ]
+}

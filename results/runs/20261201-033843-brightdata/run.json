@@ -1,0 +1,248 @@
+{
+  "id": "20261201-033843-brightdata",
+  "provider": "brightdata",
+  "provider_name": "Bright Data",
+  "provider_doc": "Bright Data via Web Unlocker API, POST https://api.brightdata.com/request (format \"raw\"). Country: country (ISO 3166-1 alpha-2, lowercase); omitted = no fixed location, Bright Data picks the exit country per target. BRIGHTDATA_PROXY (http://user:pass@host:port) sends our calls to Bright Data through that proxy, for when Bright Data refuses our own IP.",
+  "command": "python3 scrape_html.py ota-ecommerce-benchmark.csv --provider brightdata -c 10 --retries 3 --countries countries.csv -p zone=temp_test",
+  "input": "ota-ecommerce-benchmark.csv",
+  "urls": 5000,
+  "limit": null,
+  "concurrency": 10,
+  "retries": 3,
+  "country": null,
+  "country_map": {
+    "gaincity.com": "sg",
+    "bukalapak.com": "id",
+    "showpo.com": "au"
+  },
+  "countries": {
+    "sg": 17,
+    "au": 15,
+    "id": 5
+  },
+  "params": {
+    "zone": "temp_test"
+  },
+  "timeout": 360,
+  "host": "mac-m6-rnd-2",
+  "started_at": "2026-12-01T03:38:43Z",
+  "finished_at": "2026-12-01T10:51:26Z",
+  "status": "finished",
+  "provider_settings": {
+    "client proxy": "proxy.mrscraper.com:10000 (exit SG)"
+  },
+  "summary": {
+    "done": 5000,
+    "ok": 4844,
+    "failed": 156,
+    "latency": {
+      "avg": 12.117,
+      "p50": 8.213,
+      "p95": 26.228,
+      "max": 356.471
+    },
+    "html_bytes": 3210708949,
+    "wall_secs": 16107.3,
+    "errors": [
+      {
+        "status": 402,
+        "reason": "Residential Failed (bad_endpoint): Requested site is not available for immediate residential (no KYC) access mode in accordance with robots.txt. To get full residential access for targeting this site, fill in the KYC form: https://brightdata.com/cp/kyc",
+        "count": 35
+      },
+      {
+        "status": 400,
+        "reason": "Targeting target.com requires Premium permissions. To enable 'Premium domains', go to your Web Unlocker zone configuration page: https://brightdata.com/cp/zones/temp_test/edit?id=hl_a18daf50. Learn more: https://docs.brightdata.com/scraping-automation/web-unlocker/features#web-unlocker-api-premium-domains",
+        "count": 23
+      },
+      {
+        "status": 502,
+        "reason": "Request retries exceeded",
+        "count": 19
+      },
+      {
+        "status": 400,
+        "reason": "Targeting lazada.co.th requires Premium permissions. To enable 'Premium domains', go to your Web Unlocker zone configuration page: https://brightdata.com/cp/zones/temp_test/edit?id=hl_a18daf50. Learn more: https://docs.brightdata.com/scraping-automation/web-unlocker/features#web-unlocker-api-premium-domains",
+        "count": 12
+      },
+      {
+        "status": "ERR",
+        "reason": "URLError: <urlopen error _ssl.c:1112: The handshake operation timed out>",
+        "count": 10
+      },
+      {
+        "status": 405,
+        "reason": "Method Not Allowed",
+        "count": 9
+      },
+      {
+        "status": 400,
+        "reason": "Targeting costco.com requires Premium permissions. To enable 'Premium domains', go to your Web Unlocker zone configuration page: https://brightdata.com/cp/zones/temp_test/edit?id=hl_a18daf50. Learn more: https://docs.brightdata.com/scraping-automation/web-unlocker/features#web-unlocker-api-premium-domains",
+        "count": 9
+      },
+      {
+        "status": 404,
+        "reason": "Not Found",
+        "count": 6
+      },
+      {
+        "status": 400,
+        "reason": "Targeting lazada.com.ph requires Premium permissions. To enable 'Premium domains', go to your Web Unlocker zone configuration page: https://brightdata.com/cp/zones/temp_test/edit?id=hl_a18daf50. Learn more: https://docs.brightdata.com/scraping-automation/web-unlocker/features#web-unlocker-api-premium-domains",
+        "count": 3
+      },
+      {
+        "status": 400,
+        "reason": "Targeting lazada.co.id requires Premium permissions. To enable 'Premium domains', go to your Web Unlocker zone configuration page: https://brightdata.com/cp/zones/temp_test/edit?id=hl_a18daf50. Learn more: https://docs.brightdata.com/scraping-automation/web-unlocker/features#web-unlocker-api-premium-domains",
+        "count": 3
+      },
+      {
+        "status": 400,
+        "reason": "Targeting despegar.com.mx requires Premium permissions. To enable 'Premium domains', go to your Web Unlocker zone configuration page: https://brightdata.com/cp/zones/temp_test/edit?id=hl_a18daf50. Learn more: https://docs.brightdata.com/scraping-automation/web-unlocker/features#web-unlocker-api-premium-domains",
+        "count": 2
+      },
+      {
+        "status": 400,
+        "reason": "Targeting shopee.sg requires Premium permissions. To enable 'Premium domains', go to your Web Unlocker zone configuration page: https://brightdata.com/cp/zones/temp_test/edit?id=hl_a18daf50. Learn more: https://docs.brightdata.com/scraping-automation/web-unlocker/features#web-unlocker-api-premium-domains",
+        "count": 2
+      },
+      {
+        "status": "ERR",
+        "reason": "TimeoutError: Bright Data result still pending after 360s (response id s1w15t1796120554597rk0nikifibno)",
+        "count": 1
+      },
+      {
+        "status": "ERR",
+        "reason": "TimeoutError: Bright Data result still pending after 360s (response id s3w2t1796120554696rdbavag8cs7k)",
+        "count": 1
+      },
+      {
+        "status": "ERR",
+        "reason": "TimeoutError: Bright Data result still pending after 360s (response id s3w10t1796120554428ra9hjrtseidk)",
+        "count": 1
+      },
+      {
+        "status": 400,
+        "reason": "Targeting lazada.sg requires Premium permissions. To enable 'Premium domains', go to your Web Unlocker zone configuration page: https://brightdata.com/cp/zones/temp_test/edit?id=hl_a18daf50. Learn more: https://docs.brightdata.com/scraping-automation/web-unlocker/features#web-unlocker-api-premium-domains",
+        "count": 1
+      },
+      {
+        "status": "ERR",
+        "reason": "TimeoutError: Bright Data result still pending after 360s (response id s3w16t1796120717059rcfc6c7lbl68)",
+        "count": 1
+      },
+      {
+        "status": "ERR",
+        "reason": "URLError: <urlopen error timed out>",
+        "count": 1
+      },
+      {
+        "status": 410,
+        "reason": "Gone",
+        "count": 1
+      },
+      {
+        "status": "ERR",
+        "reason": "TimeoutError: Bright Data result still pending after 360s (response id s4w13t1796120908841rgc1cdtq8dlc)",
+        "count": 1
+      },
+      {
+        "status": "ERR",
+        "reason": "TimeoutError: Bright Data result still pending after 360s (response id s2w16t1796120917067rgf12omrl0dg)",
+        "count": 1
+      },
+      {
+        "status": "ERR",
+        "reason": "TimeoutError: Bright Data result still pending after 360s (response id s2w6t1796120981501r3m9p3bcclh)",
+        "count": 1
+      },
+      {
+        "status": "ERR",
+        "reason": "TimeoutError: Bright Data result still pending after 360s (response id s2w11t1796121078562r0qt965b13ro)",
+        "count": 1
+      },
+      {
+        "status": 400,
+        "reason": "Targeting cdiscount.com requires Premium permissions. To enable 'Premium domains', go to your Web Unlocker zone configuration page: https://brightdata.com/cp/zones/temp_test/edit?id=hl_a18daf50. Learn more: https://docs.brightdata.com/scraping-automation/web-unlocker/features#web-unlocker-api-premium-domains",
+        "count": 1
+      },
+      {
+        "status": "ERR",
+        "reason": "TimeoutError: Bright Data result still pending after 360s (response id s3w3t1796121185660rgqcm1fdubis)",
+        "count": 1
+      },
+      {
+        "status": "ERR",
+        "reason": "TimeoutError: Bright Data result still pending after 360s (response id s3w9t1796121322243r3pjh44ol4fo)",
+        "count": 1
+      },
+      {
+        "status": "ERR",
+        "reason": "TimeoutError: Bright Data result still pending after 360s (response id s3w11t1796121342658rbg4adrjrlgs)",
+        "count": 1
+      },
+      {
+        "status": "ERR",
+        "reason": "TimeoutError: Bright Data result still pending after 360s (response id s3w11t1796121358496rao0hpoqr8q8)",
+        "count": 1
+      },
+      {
+        "status": "ERR",
+        "reason": "TimeoutError: Bright Data result still pending after 360s (response id s3w11t1796121359235rbp9d7699gg)",
+        "count": 1
+      },
+      {
+        "status": "ERR",
+        "reason": "TimeoutError: Bright Data result still pending after 360s (response id s1w12t1796121399179r263vk7qsqpg)",
+        "count": 1
+      },
+      {
+        "status": "ERR",
+        "reason": "TimeoutError: Bright Data result still pending after 360s (response id s2w16t1796121442152ra6arm2hr7u8)",
+        "count": 1
+      },
+      {
+        "status": "ERR",
+        "reason": "TimeoutError: Bright Data result still pending after 360s (response id s4w3t1796121630602rq8si7s2u2sc)",
+        "count": 1
+      },
+      {
+        "status": "ERR",
+        "reason": "TimeoutError: Bright Data result still pending after 360s (response id s2w3t1796121682818r6onc9ru5dhs)",
+        "count": 1
+      },
+      {
+        "status": "ERR",
+        "reason": "TimeoutError: Bright Data result still pending after 360s (response id s2w3t1796121759768rud28hutdf9)",
+        "count": 1
+      },
+      {
+        "status": "ERR",
+        "reason": "TimeoutError: Bright Data result still pending after 360s (response id s2w14t1796121802484rodrod91f7b8)",
+        "count": 1
+      }
+    ],
+    "attempts": 6575,
+    "retried": 776,
+    "recovered": 620
+  },
+  "reruns": [
+    {
+      "command": "python3 scrape_html.py runs/20261201-033843-brightdata/failed.csv --provider brightdata --into runs/20261201-033843-brightdata -c 10 --retries 3 --countries countries.csv -p zone=temp_test -p async=true",
+      "input": "runs/20261201-033843-brightdata/failed.csv",
+      "urls": 294,
+      "concurrency": 10,
+      "retries": 3,
+      "params": {
+        "zone": "temp_test",
+        "async": "true"
+      },
+      "provider_settings": {
+        "client proxy": "proxy.mrscraper.com:10000 (exit SG)"
+      },
+      "host": "mac-m6-rnd-2",
+      "started_at": "2026-12-01T08:30:09Z",
+      "finished_at": "2026-12-01T10:51:26Z",
+      "wall_secs": 8476.3,
+      "recovered": 138
+    }
+  ]
+}

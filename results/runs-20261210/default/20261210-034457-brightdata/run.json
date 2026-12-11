@@ -1,0 +1,122 @@
+{
+  "id": "20261210-034457-brightdata",
+  "provider": "brightdata",
+  "provider_name": "Bright Data",
+  "provider_doc": "Bright Data via Web Unlocker API, POST https://api.brightdata.com/request (format \"raw\"). Country: country (ISO 3166-1 alpha-2, lowercase); omitted = no fixed location, Bright Data picks the exit country per target. BRIGHTDATA_PROXY (http://user:pass@host:port) sends our calls to Bright Data through that proxy, for when Bright Data refuses our own IP. -p async=true submits the page (POST /unblocker/req) and polls GET /unblocker/get_result instead, so no call stays open while Bright Data works: for proxies that cut connections left idle for ~30 s.",
+  "command": "python3 scrape_html.py ota-ecommerce-benchmark.csv --retries 3 --countries countries.csv --provider brightdata -c 10 -p zone=temp_test --runs-dir runs/default",
+  "input": "ota-ecommerce-benchmark.csv",
+  "urls": 5000,
+  "limit": null,
+  "concurrency": 10,
+  "retries": 3,
+  "country": null,
+  "country_map": {
+    "gaincity.com": "sg",
+    "bukalapak.com": "id",
+    "showpo.com": "au"
+  },
+  "countries": {
+    "sg": 17,
+    "au": 15,
+    "id": 5
+  },
+  "params": {
+    "zone": "temp_test"
+  },
+  "timeout": 360,
+  "host": "mac-m6-rnd-2",
+  "started_at": "2026-12-10T03:44:57Z",
+  "finished_at": "2026-12-10T05:54:53Z",
+  "status": "finished",
+  "provider_settings": {
+    "client proxy": "proxy.mrscraper.com:10000 (exit SG)"
+  },
+  "summary": {
+    "done": 5000,
+    "ok": 4721,
+    "failed": 279,
+    "latency": {
+      "avg": 11.267,
+      "p50": 8.987,
+      "p95": 25.39,
+      "max": 107.533
+    },
+    "html_bytes": 3113298990,
+    "wall_secs": 7796.3,
+    "errors": [
+      {
+        "status": "ERR",
+        "reason": "RemoteDisconnected: Remote end closed connection without response",
+        "count": 99
+      },
+      {
+        "status": 400,
+        "reason": "Bad Request",
+        "count": 56
+      },
+      {
+        "status": 402,
+        "reason": "Payment Required",
+        "count": 34
+      },
+      {
+        "status": 404,
+        "reason": "Not Found",
+        "count": 20
+      },
+      {
+        "status": "ERR",
+        "reason": "URLError: <urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>",
+        "count": 18
+      },
+      {
+        "status": 503,
+        "reason": "Service Unavailable",
+        "count": 13
+      },
+      {
+        "status": 405,
+        "reason": "Method Not Allowed",
+        "count": 13
+      },
+      {
+        "status": 406,
+        "reason": "Not Acceptable",
+        "count": 12
+      },
+      {
+        "status": 502,
+        "reason": "response body was rejected",
+        "count": 6
+      },
+      {
+        "status": 410,
+        "reason": "Gone",
+        "count": 4
+      },
+      {
+        "status": 503,
+        "reason": "response status was rejected: 503 Service Unavailable",
+        "count": 1
+      },
+      {
+        "status": 502,
+        "reason": "captcha or protection page found",
+        "count": 1
+      },
+      {
+        "status": 502,
+        "reason": "Captcha resolve failed",
+        "count": 1
+      },
+      {
+        "status": 444,
+        "reason": "Error",
+        "count": 1
+      }
+    ],
+    "attempts": 5625,
+    "retried": 287,
+    "recovered": 142
+  }
+}

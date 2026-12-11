@@ -1,0 +1,82 @@
+{
+  "id": "20261201-031700-zyte",
+  "provider": "zyte",
+  "provider_name": "Zyte API",
+  "provider_doc": "Zyte API via POST https://api.zyte.com/v1/extract, HTTP request mode (httpResponseBody; -p browserHtml=true for a browser request). Country: geolocation (alpha-2, upper case); omitted = Zyte picks one per website (US on api.country.is).",
+  "command": "python3 scrape_html.py ota-ecommerce-benchmark.csv --provider zyte -c 10 --retries 3 --countries countries.csv",
+  "input": "ota-ecommerce-benchmark.csv",
+  "urls": 5000,
+  "limit": null,
+  "concurrency": 10,
+  "retries": 3,
+  "country": null,
+  "country_map": {
+    "gaincity.com": "sg",
+    "bukalapak.com": "id",
+    "showpo.com": "au"
+  },
+  "countries": {
+    "sg": 17,
+    "au": 15,
+    "id": 5
+  },
+  "params": {},
+  "timeout": 360,
+  "host": "mac-m6-rnd-2",
+  "started_at": "2026-12-01T03:17:00Z",
+  "finished_at": "2026-12-01T05:13:12Z",
+  "status": "finished",
+  "summary": {
+    "done": 5000,
+    "ok": 4917,
+    "failed": 83,
+    "latency": {
+      "avg": 13.259,
+      "p50": 6.416,
+      "p95": 43.03,
+      "max": 409.452
+    },
+    "html_bytes": 3220212303,
+    "wall_secs": 6972.5,
+    "errors": [
+      {
+        "status": 471,
+        "reason": "Error",
+        "count": 27
+      },
+      {
+        "status": 520,
+        "reason": "Zyte API could not get a ban-free response in a reasonable time. See https://docs.zyte.com/zyte-api/usage/errors.html#ban-responses",
+        "count": 24
+      },
+      {
+        "status": 451,
+        "reason": "Extraction for the domain gate1travel.com is forbidden.",
+        "count": 17
+      },
+      {
+        "status": 404,
+        "reason": "Not Found",
+        "count": 11
+      },
+      {
+        "status": 405,
+        "reason": "Method Not Allowed",
+        "count": 2
+      },
+      {
+        "status": 401,
+        "reason": "Unauthorized",
+        "count": 1
+      },
+      {
+        "status": 410,
+        "reason": "Gone",
+        "count": 1
+      }
+    ],
+    "attempts": 5167,
+    "retried": 90,
+    "recovered": 66
+  }
+}

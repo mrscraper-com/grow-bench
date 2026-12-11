@@ -1,0 +1,129 @@
+provider,category,sub_category,urls,weight,complete
+MrScraper (browserRendering=true),E-commerce,beauty & personal care,179,7.81,99.44
+MrScraper (browserRendering=true),E-commerce,books & media,4,,75.0
+MrScraper (browserRendering=true),E-commerce,clothing,282,11.75,97.16
+MrScraper (browserRendering=true),E-commerce,electronics,205,9.45,92.2
+MrScraper (browserRendering=true),E-commerce,foods,159,7.35,99.37
+MrScraper (browserRendering=true),E-commerce,home & living,166,5.77,96.39
+MrScraper (browserRendering=true),E-commerce,marketplace,50,3.53,76.0
+MrScraper (browserRendering=true),E-commerce,sports & outdoors,104,4.34,100.0
+MrScraper (browserRendering=true),OTA,car rental,173,6.18,98.27
+MrScraper (browserRendering=true),OTA,cruises,186,6.4,99.46
+MrScraper (browserRendering=true),OTA,experience,220,6.87,98.64
+MrScraper (browserRendering=true),OTA,flight,170,7.19,97.06
+MrScraper (browserRendering=true),OTA,ground transport,97,3.32,98.97
+MrScraper (browserRendering=true),OTA,hotel,201,6.83,97.01
+MrScraper (browserRendering=true),OTA,multi-service,5,,80.0
+MrScraper (browserRendering=true),OTA,tour package,474,13.21,96.84
+Firecrawl,E-commerce,beauty & personal care,179,7.81,100.0
+Firecrawl,E-commerce,books & media,4,,75.0
+Firecrawl,E-commerce,clothing,282,11.75,98.94
+Firecrawl,E-commerce,electronics,205,9.45,94.63
+Firecrawl,E-commerce,foods,159,7.35,95.6
+Firecrawl,E-commerce,home & living,166,5.77,96.39
+Firecrawl,E-commerce,marketplace,50,3.53,72.0
+Firecrawl,E-commerce,sports & outdoors,104,4.34,100.0
+Firecrawl,OTA,car rental,173,6.18,98.84
+Firecrawl,OTA,cruises,186,6.4,99.46
+Firecrawl,OTA,experience,220,6.87,98.18
+Firecrawl,OTA,flight,170,7.19,87.06
+Firecrawl,OTA,ground transport,97,3.32,98.97
+Firecrawl,OTA,hotel,201,6.83,94.03
+Firecrawl,OTA,multi-service,5,,80.0
+Firecrawl,OTA,tour package,474,13.21,97.26
+MrScraper (default),E-commerce,beauty & personal care,179,7.81,93.3
+MrScraper (default),E-commerce,books & media,4,,75.0
+MrScraper (default),E-commerce,clothing,282,11.75,93.97
+MrScraper (default),E-commerce,electronics,205,9.45,86.83
+MrScraper (default),E-commerce,foods,159,7.35,83.02
+MrScraper (default),E-commerce,home & living,166,5.77,92.17
+MrScraper (default),E-commerce,marketplace,50,3.53,82.0
+MrScraper (default),E-commerce,sports & outdoors,104,4.34,89.42
+MrScraper (default),OTA,car rental,173,6.18,100.0
+MrScraper (default),OTA,cruises,186,6.4,94.09
+MrScraper (default),OTA,experience,220,6.87,95.45
+MrScraper (default),OTA,flight,170,7.19,94.71
+MrScraper (default),OTA,ground transport,97,3.32,92.78
+MrScraper (default),OTA,hotel,201,6.83,95.52
+MrScraper (default),OTA,multi-service,5,,60.0
+MrScraper (default),OTA,tour package,474,13.21,90.51
+Bright Data,E-commerce,beauty & personal care,179,7.81,94.41
+Bright Data,E-commerce,books & media,4,,100.0
+Bright Data,E-commerce,clothing,282,11.75,88.65
+Bright Data,E-commerce,electronics,205,9.45,81.95
+Bright Data,E-commerce,foods,159,7.35,87.42
+Bright Data,E-commerce,home & living,166,5.77,86.75
+Bright Data,E-commerce,marketplace,50,3.53,88.0
+Bright Data,E-commerce,sports & outdoors,104,4.34,89.42
+Bright Data,OTA,car rental,173,6.18,94.22
+Bright Data,OTA,cruises,186,6.4,93.01
+Bright Data,OTA,experience,220,6.87,95.0
+Bright Data,OTA,flight,170,7.19,92.94
+Bright Data,OTA,ground transport,97,3.32,92.78
+Bright Data,OTA,hotel,201,6.83,94.03
+Bright Data,OTA,multi-service,5,,60.0
+Bright Data,OTA,tour package,474,13.21,91.35
+Zyte API,E-commerce,beauty & personal care,179,7.81,89.39
+Zyte API,E-commerce,books & media,4,,75.0
+Zyte API,E-commerce,clothing,282,11.75,90.07
+Zyte API,E-commerce,electronics,205,9.45,86.83
+Zyte API,E-commerce,foods,159,7.35,88.68
+Zyte API,E-commerce,home & living,166,5.77,88.55
+Zyte API,E-commerce,marketplace,50,3.53,76.0
+Zyte API,E-commerce,sports & outdoors,104,4.34,91.35
+Zyte API,OTA,car rental,173,6.18,87.86
+Zyte API,OTA,cruises,186,6.4,94.62
+Zyte API,OTA,experience,220,6.87,94.09
+Zyte API,OTA,flight,170,7.19,82.35
+Zyte API,OTA,ground transport,97,3.32,92.78
+Zyte API,OTA,hotel,201,6.83,92.04
+Zyte API,OTA,multi-service,5,,60.0
+Zyte API,OTA,tour package,474,13.21,88.19
+Decodo,E-commerce,beauty & personal care,179,7.81,87.15
+Decodo,E-commerce,books & media,4,,100.0
+Decodo,E-commerce,clothing,282,11.75,90.78
+Decodo,E-commerce,electronics,205,9.45,85.85
+Decodo,E-commerce,foods,159,7.35,91.19
+Decodo,E-commerce,home & living,166,5.77,85.54
+Decodo,E-commerce,marketplace,50,3.53,72.0
+Decodo,E-commerce,sports & outdoors,104,4.34,89.42
+Decodo,OTA,car rental,173,6.18,98.84
+Decodo,OTA,cruises,186,6.4,94.09
+Decodo,OTA,experience,220,6.87,95.0
+Decodo,OTA,flight,170,7.19,66.47
+Decodo,OTA,ground transport,97,3.32,93.81
+Decodo,OTA,hotel,201,6.83,85.07
+Decodo,OTA,multi-service,5,,60.0
+Decodo,OTA,tour package,474,13.21,90.72
+Oxylabs,E-commerce,beauty & personal care,179,7.81,83.24
+Oxylabs,E-commerce,books & media,4,,50.0
+Oxylabs,E-commerce,clothing,282,11.75,90.78
+Oxylabs,E-commerce,electronics,205,9.45,80.98
+Oxylabs,E-commerce,foods,159,7.35,90.57
+Oxylabs,E-commerce,home & living,166,5.77,84.94
+Oxylabs,E-commerce,marketplace,50,3.53,50.0
+Oxylabs,E-commerce,sports & outdoors,104,4.34,89.42
+Oxylabs,OTA,car rental,173,6.18,98.84
+Oxylabs,OTA,cruises,186,6.4,94.09
+Oxylabs,OTA,experience,220,6.87,95.45
+Oxylabs,OTA,flight,170,7.19,65.88
+Oxylabs,OTA,ground transport,97,3.32,92.78
+Oxylabs,OTA,hotel,201,6.83,86.57
+Oxylabs,OTA,multi-service,5,,60.0
+Oxylabs,OTA,tour package,474,13.21,90.93
+Apify,E-commerce,beauty & personal care,179,7.81,72.63
+Apify,E-commerce,books & media,4,,75.0
+Apify,E-commerce,clothing,282,11.75,78.37
+Apify,E-commerce,electronics,205,9.45,59.51
+Apify,E-commerce,foods,159,7.35,84.28
+Apify,E-commerce,home & living,166,5.77,80.72
+Apify,E-commerce,marketplace,50,3.53,70.0
+Apify,E-commerce,sports & outdoors,104,4.34,47.12
+Apify,OTA,car rental,173,6.18,95.95
+Apify,OTA,cruises,186,6.4,93.55
+Apify,OTA,experience,220,6.87,90.91
+Apify,OTA,flight,170,7.19,77.65
+Apify,OTA,ground transport,97,3.32,87.63
+Apify,OTA,hotel,201,6.83,92.04
+Apify,OTA,multi-service,5,,60.0
+Apify,OTA,tour package,474,13.21,90.3

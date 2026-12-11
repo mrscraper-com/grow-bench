@@ -1,0 +1,83 @@
+{
+  "id": "20261210-034457-zyte",
+  "provider": "zyte",
+  "provider_name": "Zyte API",
+  "provider_doc": "Zyte API via POST https://api.zyte.com/v1/extract, HTTP request mode (httpResponseBody; -p browserHtml=true for a browser request). Country: geolocation (alpha-2, upper case); omitted = Zyte picks one per website (US on api.country.is).",
+  "command": "python3 scrape_html.py ota-ecommerce-benchmark.csv --retries 3 --countries countries.csv --provider zyte -c 10 --runs-dir runs/default",
+  "input": "ota-ecommerce-benchmark.csv",
+  "urls": 5000,
+  "limit": null,
+  "concurrency": 10,
+  "retries": 3,
+  "country": null,
+  "country_map": {
+    "gaincity.com": "sg",
+    "bukalapak.com": "id",
+    "showpo.com": "au"
+  },
+  "countries": {
+    "sg": 17,
+    "au": 15,
+    "id": 5
+  },
+  "params": {},
+  "timeout": 360,
+  "host": "mac-m6-rnd-2",
+  "started_at": "2026-12-10T03:44:57Z",
+  "finished_at": "2026-12-10T04:30:03Z",
+  "status": "finished",
+  "provider_settings": {},
+  "summary": {
+    "done": 5000,
+    "ok": 4869,
+    "failed": 131,
+    "latency": {
+      "avg": 4.776,
+      "p50": 3.72,
+      "p95": 10.931,
+      "max": 103.342
+    },
+    "html_bytes": 3202065470,
+    "wall_secs": 2706.5,
+    "errors": [
+      {
+        "status": 471,
+        "reason": "Error",
+        "count": 36
+      },
+      {
+        "status": 404,
+        "reason": "Not Found",
+        "count": 33
+      },
+      {
+        "status": 520,
+        "reason": "Zyte API could not get a ban-free response in a reasonable time. See https://docs.zyte.com/zyte-api/usage/errors.html#ban-responses",
+        "count": 29
+      },
+      {
+        "status": 451,
+        "reason": "Extraction for the domain gate1travel.com is forbidden.",
+        "count": 17
+      },
+      {
+        "status": 405,
+        "reason": "Method Not Allowed",
+        "count": 6
+      },
+      {
+        "status": 401,
+        "reason": "Unauthorized",
+        "count": 6
+      },
+      {
+        "status": 410,
+        "reason": "Gone",
+        "count": 4
+      }
+    ],
+    "attempts": 5125,
+    "retried": 56,
+    "recovered": 26
+  }
+}

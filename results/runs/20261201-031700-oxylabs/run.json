@@ -1,0 +1,102 @@
+{
+  "id": "20261201-031700-oxylabs",
+  "provider": "oxylabs",
+  "provider_name": "Oxylabs",
+  "provider_doc": "Oxylabs via Web Scraper API (Classic), Realtime (POST https://realtime.oxylabs.io/v1/queries, source \"universal\"). Country: geo_location (English country name from Oxylabs' list, e.g. \"Singapore\"); omitted = Oxylabs picks the exit per request (no fixed default; seen: United Kingdom, Hong Kong).",
+  "command": "python3 scrape_html.py ota-ecommerce-benchmark.csv --provider oxylabs -c 10 --retries 3 --countries countries.csv",
+  "input": "ota-ecommerce-benchmark.csv",
+  "urls": 5000,
+  "limit": null,
+  "concurrency": 10,
+  "retries": 3,
+  "country": null,
+  "country_map": {
+    "gaincity.com": "sg",
+    "bukalapak.com": "id",
+    "showpo.com": "au"
+  },
+  "countries": {
+    "sg": 17,
+    "au": 15,
+    "id": 5
+  },
+  "params": {},
+  "timeout": 360,
+  "host": "mac-m6-rnd-2",
+  "started_at": "2026-12-01T03:17:00Z",
+  "finished_at": "2026-12-01T04:54:39Z",
+  "status": "finished",
+  "summary": {
+    "done": 5000,
+    "ok": 4711,
+    "failed": 289,
+    "latency": {
+      "avg": 8.268,
+      "p50": 6.412,
+      "p95": 16.504,
+      "max": 128.577
+    },
+    "html_bytes": 3039877880,
+    "wall_secs": 5859.6,
+    "errors": [
+      {
+        "status": 400,
+        "reason": "Provided url is not supported.",
+        "count": 85
+      },
+      {
+        "status": 599,
+        "reason": "Oxylabs could not get the page (status 613)",
+        "count": 68
+      },
+      {
+        "status": 400,
+        "reason": "Provided `url` is not supported.",
+        "count": 64
+      },
+      {
+        "status": 406,
+        "reason": "Not Acceptable",
+        "count": 22
+      },
+      {
+        "status": 599,
+        "reason": "Oxylabs could not get the page (status 10001)",
+        "count": 20
+      },
+      {
+        "status": 471,
+        "reason": "Error",
+        "count": 15
+      },
+      {
+        "status": 405,
+        "reason": "Method Not Allowed",
+        "count": 6
+      },
+      {
+        "status": 401,
+        "reason": "Unauthorized",
+        "count": 3
+      },
+      {
+        "status": 404,
+        "reason": "Not Found",
+        "count": 3
+      },
+      {
+        "status": 400,
+        "reason": "Bad Request",
+        "count": 2
+      },
+      {
+        "status": 410,
+        "reason": "Gone",
+        "count": 1
+      }
+    ],
+    "attempts": 5322,
+    "retried": 140,
+    "recovered": 51
+  }
+}

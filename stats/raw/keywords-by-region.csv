@@ -1,0 +1,57 @@
+provider,region,urls,complete
+MrScraper (browserRendering=true),East Asia,418,94.26
+MrScraper (browserRendering=true),Europe,432,96.3
+MrScraper (browserRendering=true),MENA,367,96.73
+MrScraper (browserRendering=true),North America,340,97.35
+MrScraper (browserRendering=true),Oceania,342,97.37
+MrScraper (browserRendering=true),South America,410,99.51
+MrScraper (browserRendering=true),South East Asia,366,97.81
+Firecrawl,East Asia,418,93.54
+Firecrawl,Europe,432,95.37
+Firecrawl,MENA,367,92.92
+Firecrawl,North America,340,97.94
+Firecrawl,Oceania,342,97.66
+Firecrawl,South America,410,99.27
+Firecrawl,South East Asia,366,98.09
+MrScraper (default),East Asia,418,85.89
+MrScraper (default),Europe,432,92.59
+MrScraper (default),MENA,367,95.64
+MrScraper (default),North America,340,91.47
+MrScraper (default),Oceania,342,95.03
+MrScraper (default),South America,410,89.76
+MrScraper (default),South East Asia,366,95.9
+Bright Data,East Asia,418,88.52
+Bright Data,Europe,432,88.89
+Bright Data,MENA,367,93.73
+Bright Data,North America,340,90.0
+Bright Data,Oceania,342,92.98
+Bright Data,South America,410,90.0
+Bright Data,South East Asia,366,92.35
+Zyte API,East Asia,418,86.6
+Zyte API,Europe,432,93.29
+Zyte API,MENA,367,86.65
+Zyte API,North America,340,88.24
+Zyte API,Oceania,342,89.18
+Zyte API,South America,410,88.78
+Zyte API,South East Asia,366,91.53
+Decodo,East Asia,418,86.6
+Decodo,Europe,432,90.51
+Decodo,MENA,367,87.19
+Decodo,North America,340,91.47
+Decodo,Oceania,342,90.06
+Decodo,South America,410,82.93
+Decodo,South East Asia,366,92.62
+Oxylabs,East Asia,418,86.36
+Oxylabs,Europe,432,89.35
+Oxylabs,MENA,367,87.47
+Oxylabs,North America,340,88.24
+Oxylabs,Oceania,342,88.6
+Oxylabs,South America,410,81.71
+Oxylabs,South East Asia,366,91.8
+Apify,East Asia,418,81.1
+Apify,Europe,432,90.28
+Apify,MENA,367,86.38
+Apify,North America,340,76.76
+Apify,Oceania,342,73.98
+Apify,South America,410,82.2
+Apify,South East Asia,366,83.06

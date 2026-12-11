@@ -1,0 +1,83 @@
+{
+  "id": "20261201-072459-firecrawl",
+  "provider": "firecrawl",
+  "provider_name": "Firecrawl",
+  "provider_doc": "Firecrawl via the v2 Scrape endpoint (POST https://api.firecrawl.dev/v2/scrape, formats [\"rawHtml\"]). Country: location.country (ISO 3166-1 alpha-2, upper case); omitted = US.",
+  "command": "python3 scrape_html.py ota-ecommerce-benchmark.csv --provider firecrawl -c 5 --retries 3 --countries countries.csv",
+  "input": "ota-ecommerce-benchmark.csv",
+  "urls": 5000,
+  "limit": null,
+  "concurrency": 5,
+  "retries": 3,
+  "country": null,
+  "country_map": {
+    "gaincity.com": "sg",
+    "bukalapak.com": "id",
+    "showpo.com": "au"
+  },
+  "countries": {
+    "sg": 17,
+    "au": 15,
+    "id": 5
+  },
+  "params": {},
+  "timeout": 360,
+  "host": "mac-m6-rnd-2",
+  "started_at": "2026-12-01T07:24:59Z",
+  "finished_at": "2026-12-01T10:04:41Z",
+  "status": "finished",
+  "provider_settings": {},
+  "summary": {
+    "done": 5000,
+    "ok": 4948,
+    "failed": 52,
+    "latency": {
+      "avg": 8.616,
+      "p50": 7.211,
+      "p95": 17.145,
+      "max": 177.856
+    },
+    "html_bytes": 4033843484,
+    "wall_secs": 9582.0,
+    "errors": [
+      {
+        "status": 471,
+        "reason": "Error",
+        "count": 36
+      },
+      {
+        "status": 404,
+        "reason": "Not Found",
+        "count": 7
+      },
+      {
+        "status": 406,
+        "reason": "Not Acceptable",
+        "count": 5
+      },
+      {
+        "status": 500,
+        "reason": "All scraping engines failed to retrieve content from this URL. Engines tried: [fire-engine;chrome-cdp;stealth, fire-engine(retry);chrome-cdp;stealth, pdf, document, image]. This usually happens when: (1) The URL is invalid or the page doesn't exist (404), (2) The website is blocking automated access, (3) The website is down or unreachable, (4) The page requires authentication. Double check the URL is correct and accessible in a browser. If the issue persists, contact us at help@firecrawl.com with your request ID for investigation.",
+        "count": 1
+      },
+      {
+        "status": 410,
+        "reason": "Gone",
+        "count": 1
+      },
+      {
+        "status": 500,
+        "reason": "All scraping engines failed to retrieve content from this URL. Engines tried: [fire-engine;chrome-cdp, fire-engine(retry);chrome-cdp]. This usually happens when: (1) The URL is invalid or the page doesn't exist (404), (2) The website is blocking automated access, (3) The website is down or unreachable, (4) The page requires authentication. Double check the URL is correct and accessible in a browser. If the issue persists, contact us at help@firecrawl.com with your request ID for investigation.",
+        "count": 1
+      },
+      {
+        "status": 408,
+        "reason": "The scrape operation timed out before completing. This happens when a page takes too long to load, render, or process. Possible causes: (1) The website is slow or unresponsive, (2) The page has heavy JavaScript that takes time to execute, (3) The page is very large or has many resources to load, (4) Network latency is high. To fix this, try increasing the timeout parameter in your scrape request, or if using actions, ensure your selectors are correct and the page is ready before actions are executed.",
+        "count": 1
+      }
+    ],
+    "attempts": 5023,
+    "retried": 16,
+    "recovered": 13
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "id": "20261201-032246-decodo",
+  "provider": "decodo",
+  "provider_name": "Decodo",
+  "provider_doc": "Decodo via Site Unblocker (HTTPS proxy unblock.decodo.com:60000; DECODO_API_KEY is its base64 user:password), fetched with curl. Country: X-SU-Geo header (full country name, e.g. \"Singapore\"); omitted = a location Decodo picks.",
+  "command": "python3 scrape_html.py ota-ecommerce-benchmark.csv --provider decodo -c 10 --retries 3 --countries countries.csv",
+  "input": "ota-ecommerce-benchmark.csv",
+  "urls": 5000,
+  "limit": null,
+  "concurrency": 10,
+  "retries": 3,
+  "country": null,
+  "country_map": {
+    "gaincity.com": "sg",
+    "bukalapak.com": "id",
+    "showpo.com": "au"
+  },
+  "countries": {
+    "sg": 17,
+    "au": 15,
+    "id": 5
+  },
+  "params": {},
+  "timeout": 360,
+  "host": "mac-m6-rnd-2",
+  "started_at": "2026-12-01T03:22:46Z",
+  "finished_at": "2026-12-01T05:43:01Z",
+  "status": "finished",
+  "summary": {
+    "done": 5000,
+    "ok": 4751,
+    "failed": 249,
+    "latency": {
+      "avg": 11.991,
+      "p50": 7.661,
+      "p95": 36.418,
+      "max": 178.46
+    },
+    "html_bytes": 3067233930,
+    "wall_secs": 8415.3,
+    "errors": [
+      {
+        "status": 599,
+        "reason": "We were not able to scrape the target. You can try the following: 1) Switch between JS and non-JS rendering, 2) Retry the request, 3) Switch to a different geo-location.",
+        "count": 103
+      },
+      {
+        "status": 599,
+        "reason": "Url is not supported.",
+        "count": 64
+      },
+      {
+        "status": 406,
+        "reason": "Not Acceptable",
+        "count": 22
+      },
+      {
+        "status": 404,
+        "reason": "Not Found",
+        "count": 22
+      },
+      {
+        "status": 471,
+        "reason": "Error",
+        "count": 19
+      },
+      {
+        "status": 550,
+        "reason": "Error",
+        "count": 13
+      },
+      {
+        "status": 405,
+        "reason": "Method Not Allowed",
+        "count": 4
+      },
+      {
+        "status": 410,
+        "reason": "Gone",
+        "count": 1
+      },
+      {
+        "status": 400,
+        "reason": "Bad Request",
+        "count": 1
+      }
+    ],
+    "attempts": 5578,
+    "retried": 209,
+    "recovered": 29
+  }
+}
